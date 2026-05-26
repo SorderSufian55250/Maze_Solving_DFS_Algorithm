@@ -1,0 +1,233 @@
+﻿DFS Pathfinder -- Output
+========================
+Size : 35x35
+Start: (3,5)  End: (31,33)
+
+Legend: ☢️=Start ☣️=End ⏹️=Wall ✅=Path ❄ =Explored ❌=Dead End ▫️=Unexplored
+
+⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️
+⏹️❌❌❌⏹️✅✅✅✅✅✅✅✅✅✅✅✅✅⏹️❌❌❌❌❌❌✅✅✅✅✅⏹️❌❌❌⏹️
+⏹️⏹️⏹️❌⏹️✅⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️⏹️⏹️✅⏹️❌⏹️⏹️⏹️⏹️⏹️✅⏹️⏹️⏹️✅⏹️⏹️⏹️❌⏹️
+⏹️❌⏹️❌⏹️☢️⏹️▫️▫️▫️⏹️❌❌❌⏹️✅✅✅⏹️❌⏹️✅✅✅⏹️✅⏹️❌⏹️✅✅✅✅✅⏹️
+⏹️❌⏹️❌⏹️▫️⏹️▫️⏹️▫️⏹️❌⏹️⏹️⏹️✅⏹️⏹️⏹️⏹️⏹️✅⏹️✅⏹️✅⏹️❌⏹️⏹️⏹️⏹️⏹️✅⏹️
+⏹️❌❌❌⏹️▫️⏹️▫️⏹️▫️⏹️❌⏹️❌⏹️✅✅✅✅✅✅✅⏹️✅✅✅⏹️❌⏹️✅✅✅⏹️✅⏹️
+⏹️❌⏹️⏹️⏹️▫️⏹️▫️⏹️⏹️⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️✅⏹️✅⏹️✅⏹️
+⏹️❌⏹️▫️▫️▫️▫️▫️⏹️❌❌❌⏹️❌⏹️❌❌❌❌❌❌❌❌❌❌❌⏹️✅✅✅⏹️✅✅✅⏹️
+⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️⏹️⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️✅⏹️⏹️⏹️⏹️⏹️⏹️⏹️
+⏹️❌⏹️❌❌❌❌❌❌❌⏹️❌❌❌❌❌❌❌❌❌❌❌⏹️❌⏹️❌⏹️✅⏹️✅✅✅⏹️❌⏹️
+⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️❌⏹️❌⏹️✅⏹️✅⏹️✅⏹️❌⏹️
+⏹️❌⏹️❌⏹️❌❌❌❌❌❌❌❌❌⏹️❌❌❌⏹️❌❌❌❌❌⏹️❌⏹️✅✅✅⏹️✅⏹️❌⏹️
+⏹️❌⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️⏹️⏹️⏹️⏹️✅⏹️❌⏹️
+⏹️❌❌❌⏹️❌❌❌⏹️❌❌❌❌❌❌❌⏹️❌❌❌❌❌❌❌❌❌⏹️✅✅✅✅✅⏹️❌⏹️
+⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️✅⏹️⏹️⏹️⏹️⏹️❌⏹️
+⏹️❌❌❌❌❌⏹️❌⏹️❌❌❌⏹️❌❌❌❌❌⏹️❌❌❌⏹️❌❌❌⏹️✅⏹️❌❌❌❌❌⏹️
+⏹️❌⏹️⏹️⏹️❌⏹️⏹️⏹️⏹️⏹️❌⏹️❌⏹️⏹️⏹️❌⏹️❌⏹️❌⏹️❌⏹️⏹️⏹️✅⏹️❌⏹️❌⏹️❌⏹️
+⏹️❌❌❌⏹️❌⏹️❌❌❌⏹️❌❌❌❌❌⏹️❌⏹️❌⏹️❌❌❌❌❌⏹️✅⏹️❌⏹️❌⏹️❌⏹️
+⏹️❌⏹️❌⏹️❌⏹️❌⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️✅⏹️❌⏹️❌⏹️⏹️⏹️
+⏹️❌⏹️❌⏹️❌❌❌⏹️❌⏹️❌⏹️❌❌❌❌❌⏹️❌⏹️✅✅✅✅✅✅✅⏹️❌⏹️❌❌❌⏹️
+⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️❌⏹️⏹️⏹️❌⏹️⏹️⏹️❌⏹️⏹️⏹️✅⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️❌⏹️
+⏹️❌⏹️❌⏹️❌❌❌⏹️❌❌❌❌❌⏹️❌❌❌⏹️✅✅✅⏹️❌❌✅✅✅✅✅⏹️❌⏹️❌⏹️
+⏹️⏹️⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️⏹️⏹️✅⏹️⏹️⏹️⏹️⏹️✅⏹️⏹️⏹️✅⏹️⏹️⏹️❌⏹️
+⏹️❌❌❌⏹️❌❌❌❌❌❌❌❌❌❌❌⏹️✅✅✅⏹️❌❌✅✅✅⏹️❌⏹️✅✅✅✅✅⏹️
+⏹️❌⏹️⏹️⏹️❌⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️✅⏹️⏹️⏹️⏹️⏹️✅⏹️⏹️⏹️❌⏹️⏹️⏹️⏹️⏹️✅⏹️
+⏹️❌⏹️❌❌❌❌❌⏹️❌❌❌❌❌⏹️✅✅✅⏹️❌❌✅✅✅⏹️❌❌❌❌❌❌❌⏹️✅⏹️
+⏹️❌⏹️⏹️⏹️❌⏹️⏹️⏹️❌⏹️⏹️⏹️❌⏹️✅⏹️⏹️⏹️⏹️⏹️✅⏹️▫️⏹️⏹️⏹️⏹️⏹️⏹️⏹️❌⏹️✅⏹️
+⏹️❌❌❌⏹️❌⏹️❌❌❌⏹️❌⏹️❌⏹️✅✅✅✅✅⏹️✅⏹️▫️⏹️✅✅✅✅✅⏹️❌⏹️✅⏹️
+⏹️❌⏹️❌⏹️⏹️⏹️❌⏹️⏹️⏹️❌⏹️❌⏹️⏹️⏹️⏹️⏹️✅⏹️✅⏹️⏹️⏹️✅⏹️⏹️⏹️✅⏹️❌⏹️✅⏹️
+⏹️❌⏹️❌❌❌⏹️❌❌❌❌❌⏹️❌❌❌⏹️✅✅✅⏹️✅✅✅⏹️✅✅✅⏹️✅⏹️✅✅✅⏹️
+⏹️❌⏹️⏹️⏹️❌⏹️⏹️⏹️⏹️⏹️❌⏹️❌⏹️⏹️⏹️✅⏹️⏹️⏹️▫️⏹️✅⏹️⏹️⏹️✅⏹️✅⏹️✅⏹️⏹️⏹️
+⏹️❌❌❌⏹️❌⏹️❌❌❌⏹️❌⏹️❌❌❌⏹️✅⏹️▫️▫️▫️⏹️✅✅✅✅✅⏹️✅⏹️✅✅☣️⏹️
+⏹️⏹️⏹️❌⏹️❌⏹️❌⏹️❌⏹️❌⏹️⏹️⏹️❌⏹️✅⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️✅⏹️⏹️⏹️▫️⏹️
+⏹️❌❌❌⏹️❌❌❌⏹️❌❌❌❌❌⏹️❌❌✅✅✅✅✅✅✅✅✅✅✅✅✅⏹️▫️▫️▫️⏹️
+⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️⏹️
+
+Solution path (189 steps):
+  Step  1: row 3, col 5
+  Step  2: row 2, col 5
+  Step  3: row 1, col 5
+  Step  4: row 1, col 6
+  Step  5: row 1, col 7
+  Step  6: row 1, col 8
+  Step  7: row 1, col 9
+  Step  8: row 1, col 10
+  Step  9: row 1, col 11
+  Step 10: row 1, col 12
+  Step 11: row 1, col 13
+  Step 12: row 1, col 14
+  Step 13: row 1, col 15
+  Step 14: row 1, col 16
+  Step 15: row 1, col 17
+  Step 16: row 2, col 17
+  Step 17: row 3, col 17
+  Step 18: row 3, col 16
+  Step 19: row 3, col 15
+  Step 20: row 4, col 15
+  Step 21: row 5, col 15
+  Step 22: row 5, col 16
+  Step 23: row 5, col 17
+  Step 24: row 5, col 18
+  Step 25: row 5, col 19
+  Step 26: row 5, col 20
+  Step 27: row 5, col 21
+  Step 28: row 4, col 21
+  Step 29: row 3, col 21
+  Step 30: row 3, col 22
+  Step 31: row 3, col 23
+  Step 32: row 4, col 23
+  Step 33: row 5, col 23
+  Step 34: row 5, col 24
+  Step 35: row 5, col 25
+  Step 36: row 4, col 25
+  Step 37: row 3, col 25
+  Step 38: row 2, col 25
+  Step 39: row 1, col 25
+  Step 40: row 1, col 26
+  Step 41: row 1, col 27
+  Step 42: row 1, col 28
+  Step 43: row 1, col 29
+  Step 44: row 2, col 29
+  Step 45: row 3, col 29
+  Step 46: row 3, col 30
+  Step 47: row 3, col 31
+  Step 48: row 3, col 32
+  Step 49: row 3, col 33
+  Step 50: row 4, col 33
+  Step 51: row 5, col 33
+  Step 52: row 6, col 33
+  Step 53: row 7, col 33
+  Step 54: row 7, col 32
+  Step 55: row 7, col 31
+  Step 56: row 6, col 31
+  Step 57: row 5, col 31
+  Step 58: row 5, col 30
+  Step 59: row 5, col 29
+  Step 60: row 6, col 29
+  Step 61: row 7, col 29
+  Step 62: row 7, col 28
+  Step 63: row 7, col 27
+  Step 64: row 8, col 27
+  Step 65: row 9, col 27
+  Step 66: row 10, col 27
+  Step 67: row 11, col 27
+  Step 68: row 11, col 28
+  Step 69: row 11, col 29
+  Step 70: row 10, col 29
+  Step 71: row 9, col 29
+  Step 72: row 9, col 30
+  Step 73: row 9, col 31
+  Step 74: row 10, col 31
+  Step 75: row 11, col 31
+  Step 76: row 12, col 31
+  Step 77: row 13, col 31
+  Step 78: row 13, col 30
+  Step 79: row 13, col 29
+  Step 80: row 13, col 28
+  Step 81: row 13, col 27
+  Step 82: row 14, col 27
+  Step 83: row 15, col 27
+  Step 84: row 16, col 27
+  Step 85: row 17, col 27
+  Step 86: row 18, col 27
+  Step 87: row 19, col 27
+  Step 88: row 19, col 26
+  Step 89: row 19, col 25
+  Step 90: row 19, col 24
+  Step 91: row 19, col 23
+  Step 92: row 19, col 22
+  Step 93: row 19, col 21
+  Step 94: row 20, col 21
+  Step 95: row 21, col 21
+  Step 96: row 21, col 20
+  Step 97: row 21, col 19
+  Step 98: row 22, col 19
+  Step 99: row 23, col 19
+  Step 100: row 23, col 18
+  Step 101: row 23, col 17
+  Step 102: row 24, col 17
+  Step 103: row 25, col 17
+  Step 104: row 25, col 16
+  Step 105: row 25, col 15
+  Step 106: row 26, col 15
+  Step 107: row 27, col 15
+  Step 108: row 27, col 16
+  Step 109: row 27, col 17
+  Step 110: row 27, col 18
+  Step 111: row 27, col 19
+  Step 112: row 28, col 19
+  Step 113: row 29, col 19
+  Step 114: row 29, col 18
+  Step 115: row 29, col 17
+  Step 116: row 30, col 17
+  Step 117: row 31, col 17
+  Step 118: row 32, col 17
+  Step 119: row 33, col 17
+  Step 120: row 33, col 18
+  Step 121: row 33, col 19
+  Step 122: row 33, col 20
+  Step 123: row 33, col 21
+  Step 124: row 33, col 22
+  Step 125: row 33, col 23
+  Step 126: row 33, col 24
+  Step 127: row 33, col 25
+  Step 128: row 33, col 26
+  Step 129: row 33, col 27
+  Step 130: row 33, col 28
+  Step 131: row 33, col 29
+  Step 132: row 32, col 29
+  Step 133: row 31, col 29
+  Step 134: row 30, col 29
+  Step 135: row 29, col 29
+  Step 136: row 28, col 29
+  Step 137: row 27, col 29
+  Step 138: row 27, col 28
+  Step 139: row 27, col 27
+  Step 140: row 27, col 26
+  Step 141: row 27, col 25
+  Step 142: row 28, col 25
+  Step 143: row 29, col 25
+  Step 144: row 29, col 26
+  Step 145: row 29, col 27
+  Step 146: row 30, col 27
+  Step 147: row 31, col 27
+  Step 148: row 31, col 26
+  Step 149: row 31, col 25
+  Step 150: row 31, col 24
+  Step 151: row 31, col 23
+  Step 152: row 30, col 23
+  Step 153: row 29, col 23
+  Step 154: row 29, col 22
+  Step 155: row 29, col 21
+  Step 156: row 28, col 21
+  Step 157: row 27, col 21
+  Step 158: row 26, col 21
+  Step 159: row 25, col 21
+  Step 160: row 25, col 22
+  Step 161: row 25, col 23
+  Step 162: row 24, col 23
+  Step 163: row 23, col 23
+  Step 164: row 23, col 24
+  Step 165: row 23, col 25
+  Step 166: row 22, col 25
+  Step 167: row 21, col 25
+  Step 168: row 21, col 26
+  Step 169: row 21, col 27
+  Step 170: row 21, col 28
+  Step 171: row 21, col 29
+  Step 172: row 22, col 29
+  Step 173: row 23, col 29
+  Step 174: row 23, col 30
+  Step 175: row 23, col 31
+  Step 176: row 23, col 32
+  Step 177: row 23, col 33
+  Step 178: row 24, col 33
+  Step 179: row 25, col 33
+  Step 180: row 26, col 33
+  Step 181: row 27, col 33
+  Step 182: row 28, col 33
+  Step 183: row 29, col 33
+  Step 184: row 29, col 32
+  Step 185: row 29, col 31
+  Step 186: row 30, col 31
+  Step 187: row 31, col 31
+  Step 188: row 31, col 32
+  Step 189: row 31, col 33
